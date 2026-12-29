@@ -1,4 +1,4 @@
-# Bike Sharing Performance Analysis | Power BI
+# Bike Sharing Performance Analysis | Power BI | SQL
 
 ## Project Overview
 
